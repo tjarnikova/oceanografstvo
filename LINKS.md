@@ -17,6 +17,7 @@
 - [Xarray in 45 Minutes](https://oceanhackweek.org/ohw22/tutorials/00-Mon/xarray-in-45-min.html)
 - [Gibbs Seawater Toolbox](https://www.teos-10.org/pubs/gsw/html/gsw_contents.html)
 - [cmocean](https://matplotlib.org/cmocean/)
+- [cartopy tutorial](https://kpegion.github.io/Pangeo-at-AOES/examples/cartopy-tutorial.html)
 - [John Kennedy's Blog](https://diagrammonkey.wordpress.com/2023/05/10/flying-monkeys/)
 - [An Essay About How Profoundly Stupid It Is to Shut Down NCAR](https://substack.com/home/post/p-182244283)
 
