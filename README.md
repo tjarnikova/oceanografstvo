@@ -1,4 +1,4 @@
-**Oceán v datech, oceán dat: jak se bádá oceanografům**
+**Oceán v datech, oceán dat: jak se bádá oceanografstvu**
 
 Snímky a poznámky pro přednášku v rámci Bloku Expertů na Masarykově Univerzitě v Brně, 9. dubna 2026.
 
