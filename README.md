@@ -1,5 +1,13 @@
 **Oceán v datech, oceán dat**
 
-prezentace a poznámky pro přednášku v rámci Bloku Expertů na Masarykově Univerzitě v Brně, 9. dubna 2026. 
+Snímky a poznámky pro přednášku v rámci Bloku Expertů na Masarykově Univerzitě v Brně, 9. dubna 2026.
 
-English and Czech versions available 
+Odkazy na bonusový materiál v souboru LINKS.MD (anglicky).
+
+---
+
+**Oceans in Data, Ocean of Data**
+
+Slides and notes for a lecture delivered as part of the Expert Series at Masaryk University in Brno, 9 April 2026.
+
+Links to bonus material in LINKS.MD (in English).
