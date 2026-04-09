@@ -24,6 +24,9 @@
 ### What I Do at Work
 
 My main contributions can be found on my [Google Scholar](https://scholar.google.com/citations?user=2R5dnbgAAAAJ&hl=en).
+An [interview](https://plus.rozhlas.cz/klimaticka-opatreni-funguji-jen-jich-neni-dost-rika-ceska-oceanografka-9358527) about the Global Carbon Budget for 
+Český Rozhlas (Czech).
+An [article](https://vesmir.cz/cz/casopis/archiv-casopisu/2025/cislo-5/modelujeme-okyselovani-oceanu.html) about ocean acidification in the Canadian Northwest for Vesmír (Czech).
 
 ### Shoutout
 
